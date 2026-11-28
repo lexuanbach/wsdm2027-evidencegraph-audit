@@ -21,6 +21,16 @@ historical duplication, residual-correlation, calibration and compute claims;
 see [Limits](#limits-of-this-release). The supplementary material is in
 [`supplement.pdf`](supplement.pdf).
 
+## Camera-ready supplement (28 November 2026)
+
+- [Supplement PDF](supplement.pdf), 6 pages, using the shared single-column supplement template.
+- [Supplement LaTeX source](supplement-source.zip). Unzip and run `latexmk -pdf supplement.tex` from `source/`.
+- [Companion analysis archive](camera-ready-analysis.zip), containing the later protocols, saved outputs, and analysis scripts cited in the revised paper and supplement.
+- [SHA-256 checksums](SUPPLEMENT-SHA256SUMS) for these three downloads.
+
+The supplement is distributed through this repository. It is separate from the main-article PDF and source submitted to the publisher. Paths beginning `revision/` in the supplement refer to files inside the companion analysis archive. Read `ANALYSIS-README.md` inside that archive for replay prerequisites and scope. Historical artifact inventories below describe the original release and do not replace the companion archive's manifest.
+
+
 ## Contents
 
 | Path | What it contains |
